@@ -35,5 +35,5 @@ jobs:
         with:
           feed_list: "https://gabrielmramos.dev/en/rss.xml"
           max_post_count: 3
-          template: "[$title]($url) · $date<br>$newline"
+          template: "<a href=\"$url\">$title</a> · $date<br>$newline"
           date_format: "mmm d, yyyy"

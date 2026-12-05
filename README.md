@@ -22,9 +22,9 @@ App that tells you, hour by hour, whether the internet in your region should be 
 
 ### Writing
 
-<!-- BLOG-POST-LIST:START -->[Six months with AI in production: the hard part starts after Hello World](https://gabrielmramos.dev/en/blog/seis-meses-com-ia-em-producao/) · Oct 22, 2026<br>
-[Teaching skills: the technical skill in disguise that changed how I build software](https://gabrielmramos.dev/en/blog/ensinar-para-programar-melhor/) · Jan 14, 2026<br>
-[What I learned building an IAM &lpar;Identity and Access Management&rpar; microservice from scratch](https://gabrielmramos.dev/en/blog/construindo-microservico-iam-do-zero/) · Dec 27, 2025<br>
+<!-- BLOG-POST-LIST:START --><a href="https://gabrielmramos.dev/en/blog/seis-meses-com-ia-em-producao/">Six months with AI in production: the hard part starts after Hello World</a> · Oct 22, 2026<br>
+<a href="https://gabrielmramos.dev/en/blog/ensinar-para-programar-melhor/">Teaching skills: the technical skill in disguise that changed how I build software</a> · Jan 14, 2026<br>
+<a href="https://gabrielmramos.dev/en/blog/construindo-microservico-iam-do-zero/">What I learned building an IAM &lpar;Identity and Access Management&rpar; microservice from scratch</a> · Dec 27, 2025<br>
 <!-- BLOG-POST-LIST:END -->
 [All posts](https://gabrielmramos.dev/en/blog/)
 
