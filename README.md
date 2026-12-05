@@ -3,22 +3,9 @@
   <img src="header-light.svg" alt="Gabriel Ramos — Backend .NET developer and applied AI" width="100%">
 </picture>
 
-Software Engineer Intern at PRODAM, the technology company of the São Paulo City Hall. I work on C#/.NET backend and generative AI (Gemini and Claude, via Vertex AI). Outside work, I build my own API and open-data projects.
+Software Engineer Intern at PRODAM, the technology company of the São Paulo City Hall. I work on C#/.NET backend and generative AI (Gemini and Claude, via Vertex AI): 80+ work items in 8 months, from APIs and semantic search to scheduled jobs and dashboards. Outside work, I build my own API and open-data projects.
 
-[gabrielmramos.dev](https://gabrielmramos.dev/en/) · [LinkedIn](https://www.linkedin.com/in/ongabrielramos/) · [Résumé](https://gabrielmramos.dev/curriculo-en.pdf)
-
-### Now
-
-**Software Engineer Intern, PRODAM**<br>
-80+ work items in 8 months, from APIs and semantic search to scheduled jobs and dashboards.
-
-### Projects
-
-**[sp156-mcp](https://github.com/gabrielmramos-dev/sp156-mcp)** · `v0.2.0`<br>
-MCP server that answers questions about SP156 requests from the public data. [Case study](https://gabrielmramos.dev/en/projects/sp156-mcp/)
-
-**[SinalCerto](https://github.com/gabrielmramos-dev/sinalcerto-app)** · `v1.0.0`<br>
-App that tells you, hour by hour, whether the internet in your region should be good. [Case study](https://gabrielmramos.dev/en/projects/sinalcerto-app/)
+[Résumé](https://gabrielmramos.dev/curriculo-en.pdf) · Case studies: [sp156-mcp](https://gabrielmramos.dev/en/projects/sp156-mcp/) · [SinalCerto](https://gabrielmramos.dev/en/projects/sinalcerto-app/)
 
 ### Writing
 
