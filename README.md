@@ -1,39 +1,38 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img src="header-light.svg" alt="Gabriel Ramos — Backend .NET developer and applied AI" width="100%">
+</picture>
 
-<h1 align="center">Hey, I'm Gabriel Ramos! 👋</h1>
+Software Engineer Intern at PRODAM, the technology company of the São Paulo City Hall. I work on C#/.NET backend and generative AI (Gemini and Claude, via Vertex AI). Outside work, I build my own API and open-data projects.
 
-<div align="center">
-  <img
-    src="https://skillicons.dev/icons?i=cs,dotnet,mongodb,redis,gcp,react,typescript,nodejs,postgres,docker"
-    height="40"
-    alt="Tech stack"
-  />
-</div>
+[gabrielmramos.dev](https://gabrielmramos.dev/en/) · [LinkedIn](https://www.linkedin.com/in/ongabrielramos/) · [Résumé](https://gabrielmramos.dev/curriculo-en.pdf)
 
-<br/>
+### Now
 
-<div align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&width=600&lines=Software+Development+Intern+%40+PRODAM+S%C3%A3o+Paulo;.NET+%7C+C%23+%7C+LLMs+%26+RAG;Building+real+software+for+real+people"
-    alt="Typing SVG"
-  />
-</div>
+**Software Engineer Intern, PRODAM**<br>
+80+ work items in 8 months, from APIs and semantic search to scheduled jobs and dashboards.
 
-<br/>
+### Projects
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/gabrielmramos-dev/gabrielmramos-dev/output/pacman-contribution-graph-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/gabrielmramos-dev/gabrielmramos-dev/output/pacman-contribution-graph.svg"
-    />
-    <img
-      alt="Pac-Man contribution graph"
-      src="https://raw.githubusercontent.com/gabrielmramos-dev/gabrielmramos-dev/output/pacman-contribution-graph.svg"
-      width="100%"
-    />
-  </picture>
-</p>
+**[sp156-mcp](https://github.com/gabrielmramos-dev/sp156-mcp)** · `v0.2.0`<br>
+MCP server that answers questions about SP156 requests from the public data. [Case study](https://gabrielmramos.dev/en/projects/sp156-mcp/)
+
+**[SinalCerto](https://github.com/gabrielmramos-dev/sinalcerto-app)** · `v1.0.0`<br>
+App that tells you, hour by hour, whether the internet in your region should be good. [Case study](https://gabrielmramos.dev/en/projects/sinalcerto-app/)
+
+### Writing
+
+<!-- BLOG-POST-LIST:START -->
+[Six months with AI in production: the hard part starts after Hello World](https://gabrielmramos.dev/en/blog/seis-meses-com-ia-em-producao/) · Oct 22, 2026<br>
+[Teaching skills: the technical skill in disguise that changed how I build software](https://gabrielmramos.dev/en/blog/ensinar-para-programar-melhor/) · Jan 14, 2026<br>
+<!-- BLOG-POST-LIST:END -->
+[All posts](https://gabrielmramos.dev/en/blog/)
+
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="contrib-dark.svg">
+  <img src="contrib-light.svg" alt="GitHub contributions in the last year" width="100%">
+</picture>
+
+<sub>C# · .NET · ASP.NET Core · Vertex AI · MongoDB</sub>
