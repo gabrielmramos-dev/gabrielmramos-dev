@@ -3,7 +3,7 @@
   <img src="header-light.svg" alt="Gabriel Ramos — Backend .NET developer and applied AI" width="100%">
 </picture>
 
-Software Engineer Intern at PRODAM, the technology company of the São Paulo City Hall. I work on C#/.NET backend and generative AI (Gemini and Claude, via Vertex AI): 80+ work items in 8 months, from APIs and semantic search to scheduled jobs and dashboards. Outside work, I build my own API and open-data projects.
+Software Engineer Intern at PRODAM, the technology company of the São Paulo City Hall. I work on C#/.NET backend and generative AI (Gemini and Claude, via Vertex AI): 89 work items in 8 months, from APIs and semantic search to scheduled jobs and dashboards. Outside work, I build my own API and open-data projects.
 
 [Résumé](https://gabrielmramos.dev/curriculo-en.pdf) · Case studies: [sp156-mcp](https://gabrielmramos.dev/en/projects/sp156-mcp/) · [SinalCerto](https://gabrielmramos.dev/en/projects/sinalcerto-app/)
 
